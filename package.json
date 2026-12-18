@@ -1,0 +1,27 @@
+{
+  "name": "webhook-verify-edge",
+  "version": "0.1.0",
+  "description": "Zero-dependency Web Crypto webhook HMAC signature verifier for Polar.sh (Standard Webhooks), Stripe, and GitHub on Cloudflare Workers & edge runtimes.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/webhook-verify-edge.test.ts"
+  },
+  "homepage": "https://specforge.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/specforge-dev/specforge-studio"
+  },
+  "keywords": [
+    "webhook",
+    "hmac",
+    "polar",
+    "stripe",
+    "github",
+    "cloudflare-workers",
+    "edge"
+  ],
+  "license": "MIT"
+}
