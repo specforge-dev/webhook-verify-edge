@@ -5,7 +5,7 @@ import {
   signStandardWebhook,
   signStripeWebhook,
   verifyWebhook
-} from '../src/index.ts';
+} from '../dist/index.js';
 
 test('auto-detects and verifies Polar, Stripe, and GitHub signatures while rejecting tampering/replay', async () => {
   const nowMs = 1_797_200_000_000;
